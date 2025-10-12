@@ -623,6 +623,14 @@ h1, h2, h3, h4 {
     color: #e74c3c;
 }
 
+.about-passion p,
+.about-modern p,
+.about-lifestyle p,
+.about-intro p,
+.about-experience p {
+    text-align: justify;
+}
+
 .brands-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
@@ -1016,6 +1024,14 @@ h1, h2, h3, h4 {
         gap: 2rem;
     }
 
+    .about-intro h3,
+    .about-experience h4,
+    .about-passion h4,
+    .about-modern h4,
+    .about-lifestyle h4 {
+        text-align: center;
+    }
+
     .about-images {
         position: static;
     }
@@ -1031,6 +1047,26 @@ h1, h2, h3, h4 {
     .connect-content {
         grid-template-columns: 1fr;
         gap: 2rem;
+    }
+
+    .social-links {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    .social-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .social-link {
+        justify-content: center;
+        text-align: center;
+        padding: 1.2rem 1.5rem;
     }
 
     .footer-content {
@@ -1079,6 +1115,32 @@ h1, h2, h3, h4 {
 
     .image-grid {
         grid-template-columns: 1fr;
+    }
+
+    .social-grid {
+        max-width: 300px;
+        gap: 0.8rem;
+    }
+
+    .social-link {
+        padding: 1rem 1.2rem;
+        gap: 1rem;
+    }
+
+    .social-link i {
+        font-size: 1.8rem;
+    }
+
+    .social-link span {
+        font-size: 1rem;
+    }
+
+    .about-intro h3,
+    .about-experience h4,
+    .about-passion h4,
+    .about-modern h4,
+    .about-lifestyle h4 {
+        text-align: center;
     }
 }
 
